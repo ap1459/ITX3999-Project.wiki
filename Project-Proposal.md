@@ -1,5 +1,3 @@
-# _ITX3999 Project Proposal_
-
 ## _Online safety iOS app_
 
 #### Supervisor: Kai Xu
